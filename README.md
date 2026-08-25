@@ -38,9 +38,9 @@ blinkit-grocery-analysis/
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/blinkit-grocery-analysis.git
+   git clone https:(https://github.com/vaishnavi19-coder/BlinkIT_Grocery_Data_Power_BI_project)
    ```
-2. Open `Blinkit_Grocery_Data_Power_Bi_Project.pbix` in **Power BI Desktop**.
+2. Open `"D:\innomatics lab\Power Bi\Power BI Project\Blinkit_Grocery_Data_Power_Bi_Project.pbix"` in **Power BI Desktop**.
 3. Explore the report pages and interact with the slicers and visuals.
 
 ## 📈 Key Insights
